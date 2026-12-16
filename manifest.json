@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "2026.11.29.2329",
-  "generated_at": "2026-11-29T23:29:18+00:00",
-  "games": 1556,
+  "version": "2026.12.16.1526",
+  "generated_at": "2026-12-16T15:26:41+00:00",
+  "games": 1585,
   "db": "catalog.db",
-  "db_size": 3051520,
-  "db_sha256": "d164ad77699ba840a7f413f41a14cb7d25e22b91ed5e01d37da9bbc6eb13e8ef",
+  "db_size": 3108864,
+  "db_sha256": "d483a7da167e83a0afe2196142c99429515507e0881dd2a3d464d9417e50e982",
   "images": "images/",
   "covers_zip": "covers.zip",
-  "covers_zip_size": 39722062,
-  "covers_zip_sha256": "02ec3b1fff0b628c5fcf78d8e784b7267279800032392b59ab43f8395db95782"
+  "covers_zip_size": 40466523,
+  "covers_zip_sha256": "a66615b74ec7d1786398507a1564bc796e92ec45d241f7268e828f4eaeecb36b"
 }
